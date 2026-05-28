@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Galeria Mapa",
+    "slug": "app-galeria-mapa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "O app precisa da câmera para cadastrar fotos na galeria.",
+        "NSPhotoLibraryUsageDescription": "O app precisa acessar sua galeria para selecionar imagens.",
+        "NSLocationWhenInUseUsageDescription": "O app precisa da localização para associar cada imagem a um ponto no mapa."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permita acessar a galeria para escolher imagens.",
+          "cameraPermission": "Permita acessar a câmera para tirar fotos."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permita usar sua localização para marcar as fotos no mapa."
+        }
+      ]
+    ]
+  }
+}
